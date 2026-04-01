@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&display=swap');
 
 *, *::before, *::after {
   box-sizing: border-box;
@@ -7,26 +7,108 @@
 }
 
 :root {
-  --blue:    #0047CC;
-  --blue2:   #0033A0;
-  --yellow:  #F5C400;
-  --cyan:    #00C8FF;
+  --blue:    #2563EB;
+  --blue2:   #1E3A8A;
+  --yellow:  #FACC15;
+  --cyan:    #22D3EE;
+  
+  /* Dark Mode Core (Default) */
+  --bg-main: #020617;
+  --bg-section: #0B0F19;
+  --bg-card: rgba(255, 255, 255, 0.03);
+  
+  --header-bg: rgba(2, 6, 23, 0.85);
+  --footer-bg: #020617;
+  --hero-bg: radial-gradient(circle at 50% 10%, #173477 0%, #020617 70%);
+  --stats-bg: #020617;
+  --wifi-bg: #020617;
+  
+  --white:   #FFFFFF; /* Always white */
+  --gray:    #0B0F19;
+  --dark:    #FFFFFF; /* White in dark mode, Dark in light mode */
+  --text:    #F8FAFC;
+  --text-muted: #94A3B8;
+  --card-p:  rgba(255, 255, 255, 0.7);
+  --border:  rgba(255, 255, 255, 0.08);
+  --inverse-text: #020617;
+  --speed-card-bg: var(--bg-card);
+  
+  --shadow-dark: rgba(0, 0, 0, 0.4);
+  --shadow-blue: rgba(37, 99, 235, 0.25);
+  --shadow-yellow: rgba(245, 196, 0, 0.5);
+  --shadow-red: rgba(255, 77, 77, 0.3);
+  --shadow-light: rgba(0, 0, 0, 0.1);
+  --border-light: rgba(255, 255, 255, 0.15);
+  --border-hover: rgba(34, 211, 238, 0.4);
+  --glow-cyan: rgba(34, 211, 238, 0.15);
+  --icon-bg: rgba(34, 211, 238, 0.15);
+  --hover-bg: rgba(255, 255, 255, 0.05);
+  --featured-bg: linear-gradient(145deg, #1E3A8A, #1D4ED8);
+  --red: #FF4D4D;
+  --green: #4ade80;
+  --btn-blue-gradient: linear-gradient(135deg, var(--blue), #0085FF);
+  --btn-secondary-bg: rgba(255, 255, 255, 0.15);
+  --btn-secondary-hover: rgba(255, 255, 255, 0.25);
+  --badge-bg: rgba(255, 255, 255, 0.1);
+  
+  --radius:  20px;
+}
+
+[data-theme='light'] {
+  --blue: #0047CC;
+  --blue2: #0033A0;
+  
+  /* Original First Version Replica */
+  --bg-main: #FFFFFF;
+  --bg-section: #F0F4FF;
+  --bg-card: #FFFFFF;
+  
+  --header-bg: rgba(0, 30, 100, 0.92);
+  --footer-bg: #0A1A3A;
+  --hero-bg: linear-gradient(135deg, #001766 0%, #0047CC 50%, #0085FF 100%);
+  --stats-bg: linear-gradient(135deg, #0033A0, #0047CC, #0085FF);
+  --wifi-bg: #020617;
+  
   --white:   #FFFFFF;
   --gray:    #F0F4FF;
   --dark:    #0A1A3A;
   --text:    #1B2A4E;
-  --radius:  14px;
+  --text-muted: #64748B;
+  --card-p:  #666666;
+  --border:  rgba(0, 0, 0, 0.08);
+  --inverse-text: #0A1A3A;
+  --speed-card-bg: rgba(255, 255, 255, 0.1);
+  
+  --shadow-dark: rgba(0, 0, 0, 0.1);
+  --shadow-blue: rgba(0, 71, 255, 0.35);
+  --shadow-yellow: rgba(245, 196, 0, 0.4);
+  --shadow-red: rgba(255, 77, 77, 0.3);
+  --shadow-light: rgba(0, 0, 0, 0.05);
+  --border-light: rgba(255, 255, 255, 0.2);
+  --border-hover: rgba(0, 133, 255, 0.3);
+  --glow-cyan: rgba(0, 200, 255, 0.1);
+  --icon-bg: rgba(0, 133, 255, 0.1);
+  --hover-bg: rgba(255, 255, 255, 0.9);
+  --featured-bg: linear-gradient(145deg, #001e64, #0047cc);
+  --red: #FF3333;
+  --green: #22c55e;
+  --btn-blue-gradient: linear-gradient(135deg, #0047cc, #0085FF);
+  --btn-secondary-bg: rgba(255, 255, 255, 0.2);
+  --btn-secondary-hover: rgba(255, 255, 255, 0.3);
+  --badge-bg: rgba(255, 255, 255, 0.1);
 }
 
 html {
   scroll-behavior: smooth;
+  background-color: var(--bg-main);
 }
 
 body {
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Plus Jakarta Sans', sans-serif;
   color: var(--text);
-  background: var(--white);
+  background: var(--bg-main);
   overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
 }
 
 .section {
